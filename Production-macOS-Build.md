@@ -20,6 +20,8 @@ This action executes the `set-computername.sh` shell script on the machine, whic
 [username]-[last 6 digits of the serial number]
 ```
 
+The script obtains the username from the name of the logged in user that the script is being run on, and doesn't reach out to any external service to verify. 
+
 #### Install Crashplan (DMG Installer)
 **Current application version:** 4.5.2
 
