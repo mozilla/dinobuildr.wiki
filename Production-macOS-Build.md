@@ -33,7 +33,7 @@ This action executes the `crashplan-postinstall.sh` shell script, which simply k
 ### Download Wallpaper Image (LFS File Download)
 **Associated file:** [wallpaper.jpg](https://github.com/mozilla/dinobuildr/blob/master/repo/wallpaper.jpg)
 
-This action simply downloads the file `wallpaper.jpg` to the machine and does not execute any further code. 
+This action simply downloads the file `wallpaper.jpg` to the machine and does not execute any further code. The file is hosted in LFS in the dinobuildr Github repo. 
 
 ### Install Firefox (DMG Installer)
 **Current application version:** 58.0
