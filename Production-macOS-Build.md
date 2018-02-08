@@ -63,7 +63,9 @@ This action executes the `wallpaper.sh` shell script, which copies the wallpaper
 ### Configure Dock (Shell Script)
 **Associated shell script:** [dock-config.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/dock-config.sh)
 
-This action uses `curl` to load a specific commit of the python script called [Dockutil](https://github.com/kcrawford/dockutil) into memory, then execute that script several times to configure the macOS dock. **Note:** This script references a 3rd party script, and is designed to pull down a very specific commit of that script which is verified by a SHA256 hash. The specific commit of the script has been read and approved by Mozilla IT, however we recognize that this is not an ideal situation. 
+This action uses `curl` to load a specific commit of the python script called [Dockutil](https://github.com/kcrawford/dockutil) into memory, then execute that script several times to configure the macOS dock. 
+
+**Note:** This script references a 3rd party script, and is designed to pull down a very specific commit of that script which is verified by a SHA256 hash. The specific commit of the script has been read and approved by Mozilla IT, however we recognize that this is not an ideal situation. 
 
 ### Disable Analytics Settings (Shell Script)
 **Associated shell script:** [analytics_settings.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/analytics_settings.sh)
