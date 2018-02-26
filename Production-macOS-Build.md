@@ -38,7 +38,7 @@ This action executes the `crashplan-postinstall.sh` shell script, which simply k
 This action simply downloads the file `wallpaper.jpg` to the machine and does not execute any further code. The file is hosted in LFS in the dinobuildr Github repo. 
 
 #### Install Firefox (DMG Installer)
-**Current application version:** 58.0
+**Current application version:** 58.0.2
 
 This action downloads Firefox from Mozilla source and installs the application after verifying the SHA256 hash of the downloaded file matches the expected value. 
 
@@ -48,8 +48,7 @@ This action downloads Firefox from Mozilla source and installs the application a
 This action executes the `firefox-bookmarks.sh` shell script, which creates a `distribution.ini` and places it in `/Applications/Firefox.app/Contents/Resources/distribution`. We currently use this file to define default bookmarks that are helpful for new hires. 
 
 #### Install Vidyo (DMG Installer)
-**Current application version:** 3.6.9.014
-
+**Current application version:** 3.6.14
 This action downloads the Vidyo client from v.mozilla.com and installs the application after verifying the SHA256 hash of the downloaded file matches the expected value.
 
 #### Configure Firewall (Shell Script)
