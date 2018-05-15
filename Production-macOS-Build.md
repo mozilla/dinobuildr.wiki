@@ -8,7 +8,7 @@ A quick table of the current version of the software we deploy in our build.
 | Name      | Version |
 | --------- | ------- |
 | Crashplan | 4.5.2   |
-| Firefox   | 58.0.2  |
+| Firefox   | 60  |
 | Vidyo     | 3.6.14  |
 
 ## Build Steps
