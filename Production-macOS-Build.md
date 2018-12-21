@@ -1,6 +1,6 @@
 # Production macOS Build Contents
 
-The following is a written explanation of the contents of our production macOS build. We'll go to as much detail as possible in order to make this a "human readable" document, but we always encourage anyone who is truly curious to [check out the manifest for this build](https://github.com/mozilla/dinobuildr/blob/master/manifest.json) and to [examine the scripts repository](https://github.com/mozilla/dinobuildr/tree/master/repo) to view the actual code that is being executed.  
+## TO BE REBUILT -- this section is out of date and requires major updates.
 
 ## Software Version
 A quick table of the current version of the software we deploy in our build. 
