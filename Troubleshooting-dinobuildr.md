@@ -1,5 +1,8 @@
 Tracking and troubleshooting common issues that may arise when running dinobuildr.
 
+# Using dinobuildr
+This section covers common issues that can come up when using `dinobuildr.sh` to configure new computers.
+
 ## No Internet Connection
 If dinobuildr can't contact Github it will post `Uh oh, unable to download Dinobuildr from Github.` to the Terminal.app window from which it was run.
 
@@ -12,3 +15,6 @@ Sometimes there will be major changes made to dinobuildr which will cause it to 
 ### How to resolve:
 Download the latest version of dinobuildr from Github.
 Tip: you can download the file directly using `curl -O https://raw.githubusercontent.com/mozilla/dinobuildr/master/dinobuildr.sh` from Terminal.app and then running `chmod +x dinobuildr.sh` so the file can be run from the command line.
+
+# Developing dinobuildr
+This section covers common issues that can come up while doing development work on `dinobuildr.sh`, `dino_engine.py`, and the scripts in `/resources/`
