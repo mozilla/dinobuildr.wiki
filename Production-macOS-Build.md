@@ -1,9 +1,9 @@
 # Production macOS Build Contents
 
-## TO BE REBUILT -- this section is out of date and requires major updates.
+This is a walkthrough of the steps taken by dinobuildr to configure a client system.
 
-## Software Version
-A quick table of the current version of the software we deploy in our build. 
+## Software Versions
+A quick table of the current versions of the software we deploy in our build. 
 
 | Name      | Version |
 | --------- | ------- |
@@ -14,17 +14,17 @@ A quick table of the current version of the software we deploy in our build.
 ## Build Steps
 
 ### Check macOS Version (Shell Script)
-**Associated shell script:** [macos-versioncheck.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/macos-versioncheck.sh)
+**Associated shell script:** [macos-versioncheck.sh](https://github.com/mozilla/dinobuildr/blob/master/resources/macos-versioncheck.sh)
 
 This action executes the `macos-versioncheck.sh` shell script on the machine, which queries the expected major and minor release version of macOS running on the target system (the system to be built) and checks against a minimum acceptable version. This check is important, since dinobuildr cannot automatically upgrade a system from one major version to another (from 10.12.x [Sierra] to 10.13.x [High Sierra] for example). It is important that we deploy systems with all the latest security updates running the latest version of macOS, so if the target system is below the minimum supported level, the build will fail to execute and will display an error message. 
 
 ### Configure Screensaver (Shell Script)
-**Associated shell script:** [screensaver.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/screensaver.sh)
+**Associated shell script:** [screensaver.sh](https://github.com/mozilla/dinobuildr/blob/master/resources/screensaver.sh)
 
 This action executes the `screensaver.sh` shell script on the machine, which temporarily disables the screensaver and then creates a self-deleting launchagent to set the screensaver to activate after 5 minutes of activity. The screensaver is disabled during the course of the build so that an EUS tech can easily see the progress of the build and can quickly determine when a build is complete. 
 
 ### Configure ComputerName (Shell Script)
-**Associated shell script:** [set-computername.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/set-computername.sh)
+**Associated shell script:** [set-computername.sh](https://github.com/mozilla/dinobuildr/blob/master/resources/set-computername.sh)
 
 This action executes the `set-computername.sh` shell script on the machine, which sets the LocalHostName and the ComputerName on a machine using the following naming convention: 
 ```
@@ -33,13 +33,13 @@ This action executes the `set-computername.sh` shell script on the machine, whic
 
 The script obtains the username from the name of the logged in user that the script is being run on, and doesn't reach out to any external service to verify. 
 
-### Download Crashplan deploy.properties
-
+### Download Crashplan deploy.properties (File)
+**Associated file:** [deploy.properties](https://github.com/mozilla/dinobuildr/blob/master/resources/deploy.properties)
 Downloads a config file to stop the Crashplan app from auto-opening once it's installed
 
 ### Run Crashplan Preflight (Shell Script)
-
-Runs the `crashplan_preflight.sh` script which creates the `/Library/Application Support/CrashPlan` folder, then moves the config file downloaded in the previous step into /Library/Application Support/CrashPlan
+**Associated Shell Script:** [crashplan_preflight.sh](https://github.com/mozilla/dinobuildr/blob/master/resources/crashplan_preflight.sh)
+Runs the `crashplan_preflight.sh` script which creates the `/Library/Application Support/CrashPlan` folder, then moves the config file downloaded in the previous step into `/Library/Application Support/CrashPlan`
 
 ### Install Crashplan (DMG Installer)
 
