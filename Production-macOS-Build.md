@@ -7,8 +7,8 @@ A quick table of the current version of the software we deploy in our build.
 
 | Name      | Version |
 | --------- | ------- |
-| Crashplan | 4.5.2   |
-| Firefox   | 60  |
+| Code42 CrashPlan | 6.9.0   |
+| Firefox   | 63.0.3  |
 | Vidyo     | 3.6.14  |
 
 ## Build Steps
@@ -33,19 +33,17 @@ This action executes the `set-computername.sh` shell script on the machine, whic
 
 The script obtains the username from the name of the logged in user that the script is being run on, and doesn't reach out to any external service to verify. 
 
+### Download Crashplan deploy.properties
+
+Downloads a config file to stop the Crashplan app from auto-opening once it's installed
+
+### Run Crashplan Preflight (Shell Script)
+
+Runs the `crashplan_preflight.sh` script which creates the `/Library/Application Support/CrashPlan` folder, then moves the config file downloaded in the previous step into /Library/Application Support/CrashPlan
+
 ### Install Crashplan (DMG Installer)
 
-This action downloads Crashplan PROe client from vendor source and installs the application after verifying the SHA256 hash of the downloaded file matches the expected value.
-
-### Crashplan PostInstall (Shell Script)
-**Associated shell script:** [crashplan-postinstall.sh](https://github.com/mozilla/dinobuildr/blob/master/repo/crashplan-postinstall.sh)
-
-This action executes the `crashplan-postinstall.sh` shell script, which simply kills the Crashplan PROe client, which is set by default to automatically launch after installation is complete. 
-
-### Download Wallpaper Image (LFS File Download)
-**Associated file:** [wallpaper.jpg](https://github.com/mozilla/dinobuildr/blob/master/repo/wallpaper.jpg)
-
-This action simply downloads the file `wallpaper.jpg` to the machine and does not execute any further code. The file is hosted in LFS in the dinobuildr Github repo. 
+This action downloads CrashPlan client from vendor source and installs the application after verifying the SHA256 hash of the downloaded file matches the expected value.
 
 ### Install Firefox (DMG Installer)
 
