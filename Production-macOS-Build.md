@@ -35,10 +35,12 @@ The script obtains the username from the name of the logged in user that the scr
 
 ### Download Crashplan deploy.properties (File)
 **Associated file:** [deploy.properties](https://github.com/mozilla/dinobuildr/blob/master/resources/deploy.properties)
+
 Downloads a config file to stop the Crashplan app from auto-opening once it's installed
 
 ### Run Crashplan Preflight (Shell Script)
 **Associated Shell Script:** [crashplan_preflight.sh](https://github.com/mozilla/dinobuildr/blob/master/resources/crashplan_preflight.sh)
+
 Runs the `crashplan_preflight.sh` script which creates the `/Library/Application Support/CrashPlan` folder, then moves the config file downloaded in the previous step into `/Library/Application Support/CrashPlan`
 
 ### Install Crashplan (DMG Installer)
